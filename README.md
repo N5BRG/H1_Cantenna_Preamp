@@ -1,4 +1,4 @@
-# RA_Preamp_RevB
+# H1_Cantenna_Preamp
 
 Copyright (c) 2026 Robert S. Stricklin Jr
 
